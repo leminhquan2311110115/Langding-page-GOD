@@ -1,0 +1,716 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Gạo Ông Điền - Tinh Hoa Từ Hạt Gạo Việt</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="HeaderFooter.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <header class="header">
+
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <img src="misun.png" alt="Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-company">CÔNG TY CỔ PHẦN TẬP ĐOÀN</span>
+                    <span class="logo-brand">MISUN GROUP</span>
+                </div>
+            </a>
+            <nav class="menu" id="menu">
+                <a href="index.html">Trang chủ</a>
+                <a href="index.html#about">Về Ông Điền</a>
+                <a href="index.html#process"> Ưu điểm sản phẩm</a>
+                <a href="index.html#products">Sản phẩm & bảng giá</a>
+                <a href="index.html#steps" class="open-story">Hướng dẫn sử dụng</a>
+                <a href="index.html#contact">Liên hệ</a>
+            </nav>
+            <a href="https://gaoongdien.com.vn/san-pham" class="btn btn-small js-open-order-popup">
+                Mua ngay <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <section class="hero" id="home" style="background: linear-gradient(100deg, rgba(5,25,14,0.5) 0%, rgba(8,40,20,0.3) 50%, rgba(12,40,20,0.1) 100%), url('GOD1.png') center/cover no-repeat;">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <h2 class="sub-title">
+                    GẠO SẠCH ÔNG ĐIỀN
+                </h2>
+                <h1 class="hero-title">
+                    BỮA CƠM<br>
+                    LÀNH TỪ<br>
+                    <span>
+                        CÔNG NGHỆ<br>
+                        SINH HỌC
+                    </span>
+                </h1>
+
+                <h2 class="hero-description">
+                    Từ vùng nguyên liệu Cà Mau đến mâm cơm gia đình, mỗi hạt gạo được chăm chút bằng giải pháp sinh học.
+                </h2>
+
+                <div class="hero-buttons">
+                    <a href="#order-popup" id="openOrderPopup" class="btn">
+                        ĐẶT MUA NGAY - GIAO TẬN NHÀ
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <div class="order-popup-overlay" id="orderPopup" aria-hidden="true">
+                        <div class="order-popup-box" role="dialog" aria-modal="true" aria-labelledby="orderPopupTitle">
+                            <button type="button" class="order-popup-close" id="closeOrderPopup" aria-label="Đóng cửa sổ">&times;</button>
+                            <div class="order-popup-left">
+                                <span class="order-kicker">ĐẶT HÀNG &amp; GIAO TẬN NHÀ</span>
+                                <h2 id="orderPopupTitle">
+                                    Để bữa cơm lành đến<br>
+                                    <span>với nhà bạn</span>
+                                </h2>
+                                <p class="order-desc">
+                                    Điền thông tin nhận hàng, MISUN GROUP sẽ liên hệ để xác nhận gói hàng, giá và phương án giao phù hợp. Đây là yêu cầu đặt hàng, chưa phải đơn hàng được xác nhận.
+                                </p>
+                                <a href="tel:1900388875" class="order-hotline-btn">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>Gọi tư vấn: 1900 388 875</span>
+                                </a>
+                            </div>
+                            <div class="order-popup-right">
+                                <h3>Yêu cầu đặt hàng nhanh</h3>
+                                <p class="order-form-sub">Chúng tôi sẽ liên hệ để xác nhận đơn hàng.</p>
+
+                                <form id="quickOrderForm" class="order-form" action="https://formsubmit.co/ajax/lequan16072017@gmail.com" method="POST">
+                                    <input type="hidden" name="_subject" value="Đơn đặt hàng mới từ website MISUN GROUP">
+                                    <input type="hidden" name="_captcha" value="false">
+                                    <input type="hidden" name="_template" value="table">
+
+                                    <div class="order-field">
+                                        <label for="customerName">Họ và tên</label>
+                                        <input type="text" id="customerName" name="Họ và tên" required>
+                                    </div>
+
+                                    <div class="order-field">
+                                        <label for="customerPhone">Số điện thoại nhận hàng</label>
+                                        <input type="tel" id="customerPhone" name="Số điện thoại nhận hàng" required>
+                                    </div>
+
+                                    <div class="order-field">
+                                        <label for="customerAddress">Địa chỉ giao hàng</label>
+                                        <input type="text" id="customerAddress" name="Địa chỉ giao hàng" required>
+                                    </div>
+
+                                    <div class="order-field">
+                                        <label for="packageSelect">Chọn gói</label>
+                                        <select id="packageSelect" name="Chọn gói" required>
+                                            <option value="" selected disabled>Chọn quy cách</option>
+                                            <option value="Gạo 2kg">Gạo 2kg</option>
+                                            <option value="Gạo 5kg">Gạo 5kg</option>
+                                            <option value="Combo 10kg">Combo 10kg</option>
+                                            <option value="Thùng 20kg">Thùng 20kg</option>
+                                            <option value="Thùng 25kg">Thùng 25kg</option>
+                                        </select>
+                                    </div>
+
+                                    <button type="submit" class="order-submit-btn">
+                                        <span>GỬI YÊU CẦU ĐẶT HÀNG</span>
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </button>
+
+                                    <p class="order-feedback" id="orderFeedback" aria-live="polite"></p>
+                                </form>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="tel:0901234567" class="btn-outline btn-call">
+                        <i class="fa-solid fa-phone"></i>
+                        <span> Gọi tư vấn</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-product">
+                <div class="product-glow"></div>
+                <img src="Gao2kg5kg.png" alt="Gạo Ông Điền" class="product-image-real">
+            </div>
+
+            <div class="scroll-down">
+                <span>SCROLL</span>
+                <i class="fa-solid fa-arrow-down"></i>
+            </div>
+        </div>
+    </section>
+    <section class="features">
+
+        <div class="container feature-grid">
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+
+                <div>
+                    <h3> Dinh dưỡng hữu cơ từ cây cỏ tự nhiên</h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div>
+                    <h3>Không thuốc bảo vệ thực vật</h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <div>
+                    <h3>Không đường Glucose</h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+
+                <div>
+                    <h3>100% không phân bón hóa học</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="products-section" id="products">
+
+        <div class="container">
+
+            <div class="section-heading light has-bg">
+                <span>BẢN GIÁ & QUY CÁCH</span>
+                <h2>
+                    Chọn gói gạo <br>
+                    <em>cho gia đình bạn</em>
+                </h2>
+                <p>
+                    Hai quy cách tiện lợi để trải nghiệm hoặc dùng cho bữa cơm hằng ngày.
+                </p>
+            </div>
+
+
+            <div class="products-grid">
+
+                <div class="product-card">
+                    <div class="product-image green-package">
+                        <span class="badge">
+                            BEST SELLER
+                        </span>
+                        <img src="Gao5Kg.png" alt="Gạo Ông Điền ST24" class="product-real-img">
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>Ong Dien Rice – 5KG</span>
+
+                        <h3>Gạo Ông Điền - 5KG</h3>
+
+                        <p>
+                            Phù hợp gia đình 3–5 người ăn hằng ngày, tiết kiệm chi phí vận chuyển.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                595.000đ
+                            </strong>
+
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+
+                    <div class="product-image gold-package">
+                        <img src="Gao2Kg.png" alt="Gạo Ông Điền ST24" class="product-real-img">
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>Ong Dien Rice – 2KG</span>
+
+                        <h3>Gạo Ông Điền - 2KG</h3>
+
+                        <p>
+                            Phù hợp gia đình ít người, dùng thử trải nghiệm hoặc làm quà biếu gọn nhẹ.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                238.000đ
+                            </strong>
+
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="product-card">
+
+                    <div class="product-image white-package">
+                        <img src="Gao7kg.png" alt="Gạo Ông Điền ST24" class="product-real-img">
+                    </div>
+
+                    <div class="product-info">
+
+                        <span>Dien Rice – 7KG</span>
+
+                        <h3>Gạo Ông Điền - 7KG </h3>
+
+                        <p>
+                            Phù hợp gia đình đông thành viên, nhu cầu sử dụng thường xuyên hoặc mua tích trữ để dùng dần.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>
+                                833.000đ
+                            </strong>
+
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <div class="container about-grid">
+
+            <div class="about-content">
+
+                <span class="section-label">
+                    Nỗi lo & giải pháp
+                </span>
+
+                <h2>
+                    An tâm hơn với
+                    <br>
+                    <em> từng bữa cơm nhà</em>
+                </h2>
+
+                <p>
+                    <h3>
+                        <b>Điều nhiều gia đình băn khoăn</b>
+                    </h3>
+                    <br />
+                    Gạo thông thường dễ tồn dư thuốc trừ sâu, chất tẩy trắng, chất tạo mùi hoặc có chỉ số đường huyết cao, gây hại cho sức khỏe lâu dài.
+                </p>
+
+                <p>
+                    Gạo Ông Điền lựa chọn hành trình canh tác sinh học, chú trọng chất lượng từ đồng ruộng đến bàn ăn.
+                </p>
+                <br />
+                <span class="section-label">
+                    Giải pháp của Gạo Ông Điền
+                </span>
+                <br />
+                <h2>
+                    Khỏe tự nhiên
+                    <em> từ gốc lúa</em>
+                </h2>
+                <p>Chăm sóc cây lúa bằng công nghệ sinh học, với sự tỉ mỉ trong từng công đoạn canh tác.</p>
+
+                <div class="statistics">
+
+
+                    <div>
+                        <strong>01 · Vùng nguyên liệu Cà Mau</strong>
+                        <span>Gieo trồng tại vùng nguyên liệu Cà Mau.</span>
+                    </div>
+
+                    <div>
+                        <strong>02 · Công nghệ MISUN DDMS24</strong>
+                        <span>Ứng dụng dịch trích dinh dưỡng hữu cơ sinh học MISUN DDMS24 độc quyền.</span>
+                    </div>
+
+                    <div>
+                        <strong>03 · Chăm sóc bằng drone</strong>
+                        <span>Phun chăm sóc bằng drone nông nghiệp giúp cây lúa khỏe tự nhiên.</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="about-images">
+
+                <div class="image-large">
+
+                    <div class="field-placeholder">
+                        <i class="fa-solid fa-seedling"></i>
+                        <span>GẠO ÔNG ĐIỀN</span>
+                    </div>
+
+                </div>
+
+                <div class="image-small rice-field">
+                    <i class="fa-solid fa-wheat-awn"></i>
+                </div>
+
+                <div class="image-small rice-hand">
+                    <i class="fa-solid fa-bowl-rice"></i>
+                </div>
+
+
+                <div class="quality-badge">
+
+                    <i class="fa-solid fa-certificate"></i>
+
+                    <span>
+                        CHẤT LƯỢNG<br>
+                        TẠO NÊN<br>
+                        THƯƠNG HIỆU
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="process" id="process">
+
+        <div class="container">
+
+            <div class="section-heading center light">
+
+                <span>Giá trị trong từng hạt gạo</span>
+
+                <h2>
+                    4 lý do chọn
+                    <em>Gạo Ông Điền</em>
+                </h2>
+
+                <p>
+                    Một lựa chọn chăm chút cho sức khỏe và hương vị bữa cơm gia đình.
+                </p>
+
+            </div>
+
+
+            <div class="process-grid">
+
+                <div class="process-item">
+
+                    <div class="process-number">
+                        01
+                    </div>
+
+                    <i class="bi bi-patch-check"></i>
+
+                    <h3>Chuẩn sạch quốc tế</h3>
+
+                    <p>
+                        Được kiểm nghiệm nghiêm ngặt tại SGS (Mỹ) và Eurofins (đạt chuẩn ISO/IEC 17025).
+                    </p>
+
+                </div>
+
+
+                <div class="process-line"></div>
+
+
+                <div class="process-item">
+
+                    <div class="process-number">
+                        02
+                    </div>
+
+                    <i class="bi bi-heart-pulse"></i>
+
+                    <h3>Phù hợp người ăn kiêng</h3>
+
+                    <p>
+                        Thành phần không chứa đường Glucose, không Cholesterol; phù hợp cho người ăn kiêng và tiểu đường.
+                    </p>
+
+                </div>
+
+
+                <div class="process-line"></div>
+
+
+                <div class="process-item">
+
+                    <div class="process-number">
+                        03
+                    </div>
+
+                    <i class="bi bi-stars"></i>
+
+                    <h3>Hương vị tự nhiên</h3>
+
+                    <p>
+                        Hạt gạo dẻo mềm, thơm nhẹ tự nhiên; đặc biệt để nguội cơm vẫn mềm ngon.
+                    </p>
+
+                </div>
+
+
+                <div class="process-line"></div>
+
+
+                <div class="process-item">
+
+                    <div class="process-number">
+                        04
+                    </div>
+
+                    <i class="bi bi-person-bounding-box"></i>
+                    <h3>Minh bạch nguồn gốc</h3>
+
+                    <p>
+                        Sản phẩm thuộc Công ty Cổ phần Tập đoàn MISUN GROUP, đóng gói kỹ lưỡng, bảo quản tiêu chuẩn.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="steps-section" id="steps">
+        <div class="container">
+            <div class="section-heading center">
+                <span>Bí quyết bữa cơm ngon</span>
+                <h2>
+                    Nấu cơm ngon chuẩn vị trong
+                    <em>3 bước</em>
+                </h2>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3>Vo gạo nhẹ tay</h3>
+                    <p>
+                        Vo gạo nhẹ nhàng 1–2 lần bằng nước sạch; không chà xát mạnh để giữ lớp cám dinh dưỡng.
+                    </p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3>Đong nước vừa đủ</h3>
+                    <p>
+                        Đong nước theo tỷ lệ 1 gạo : 1,1 – 1,2 nước; điều chỉnh tùy khẩu vị dẻo nhiều hay ít.
+                    </p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3>Nấu chín, ủ thêm</h3>
+                    <p>
+                        Nấu chín và ủ thêm 10 phút trước khi xới tơi để hạt cơm ráo mặt, dẻo thơm.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+
+        <div class="container cta-box">
+
+            <div class="cta-image">
+            </div>
+
+            <div>
+
+                <span>
+                    HƯƠNG VỊ CHO MỌI GIA ĐÌNH
+                </span>
+
+                <h2>
+                    Đặt Gạo Ông Điền hôm nay
+                </h2>
+
+            </div>
+
+            <a href="https://gaoongdien.com.vn/san-pham" class="btn js-open-order-popup">
+                Mua ngay
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+    </section>
+    <div class="modal" id="storyModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Câu chuyện Gạo Ông Điền</h2>
+                <span class="close-btn">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Từ một hạt gạo, bắt đầu một câu chuyện về bữa cơm lành. Ngày trước, người ta chọn gạo vì cơm ngon. Ngày nay, người ta còn muốn biết hạt gạo mình ăn được tạo ra như thế nào. Gạo Ông Điền bắt đầu từ mong muốn ấy: tạo ra một loại gạo không chỉ ngon trong bữa cơm, mà còn hướng đến một lối sống xanh hơn, sạch hơn và an toàn hơn.</p>
+
+                <p>Trên cánh đồng, Gạo Ông Điền ứng dụng công nghệ sinh học kết hợp dinh dưỡng hữu cơ được chiết xuất từ cây cỏ tự nhiên, không sử dụng thuốc bảo vệ thực vật trong quá trình canh tác. Từ vùng nguyên liệu, thu hoạch, xay xát đến tuyển chọn và đóng gói, sản phẩm được chú trọng kiểm soát để giữ chất lượng ổn định.</p>
+
+                <p>Điều làm Gạo Ông Điền khác biệt không chỉ nằm ở cách hạt lúa được trồng, mà còn ở định hướng gạo thực dưỡng, dành cho những người quan tâm đến chế độ ăn uống cân bằng và sức khỏe lâu dài. Theo cảm nang, kết quả kiểm nghiệm thể hiện trên bao bì cho thấy sản phẩm chưa phát hiện Glucose, Fructose, Sucrose và Maltose.</p>
+
+                <p>Nhưng hành trình của một hạt gạo không dừng lại ở cánh đồng. Gạo Ông Điền chú trọng xây dựng vùng nguyên liệu thông qua liên kết và hợp tác sản xuất, giúp chủ động nguồn cung, theo dõi quá trình canh tác, kiểm soát chất lượng và tăng khả năng truy xuất nguồn gốc. Để rồi khi hạt gạo xuất hiện trên bàn ăn, nó mang theo cả một hành trình: Từ cây lúa – cánh đồng – vùng nguyên liệu – quy trình...</p>
+            </div>
+        </div>
+    </div>
+    <div id="footer"></div>
+    <footer id="contact">
+        <div class="footer-rice-overlay"></div>
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo footer-logo-brand">
+                    <img src="misun.png" alt="Logo" class="logo-img">
+                    <div class="logo-text">
+                        <span class="logo-company">CÔNG TY CỔ PHẦN TẬP ĐOÀN</span>
+                        <span class="logo-brand">MISUN GROUP</span>
+                    </div>
+                </a>
+
+                <p>
+                    Mang những hạt gạo chất lượng
+                    đến từng bữa cơm Việt.
+                </p>
+
+                <div class="social">
+
+                    <a href="https://www.facebook.com/GaoOngDien">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://shopee.vn/gaoongdien99">
+                        <img src="https://cdn.simpleicons.org/shopee" alt="Shopee" width="20">
+                    </a>
+
+                    <a href="https://www.tiktok.com/@gaoongdien">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>KHÁM PHÁ</h3>
+
+                <a href="#about">Về Gạo Ông Điền</a>
+
+                <a href="#about">Công nghệ DDMS24</a>
+
+                <a href="#products">Sản phẩm &; bảng giá</a>
+
+                <a href="#order-popup" class="js-open-order-popup">Đặt hàng</a>
+
+            </div>
+
+
+            <div class="footer-column footer-info">
+
+                <h3>THÔNG TIN LIÊN HỆ</h3>
+
+                <p class="company-name">CÔNG TY CỔ PHẦN TẬP ĐOÀN MISUN GROUP</p>
+
+                <p>585/56 Nguyễn Đình Chiểu, Phường Bàn Cờ, TP. Hồ Chí Minh</p>
+
+                <p>Tổng đài tư vấn: <a href="tel:1900388875">1900 388 875</a></p>
+
+                <p>Website: <a href="https://gaoongdien.com.vn" target="_blank" rel="noopener">gaoongdien.com.vn</a></p>
+
+                <p><a href="mailto:congnghesinhhocmisun@gmail.com">congnghesinhhocmisun@gmail.com</a></p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © Gạo Ông Điền — MISUN GROUP.
+
+        </div>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        emailjs.init({ publicKey: "TYaELEYjgnJys_88x" });
+    </script>
+    <script src="Script.js"></script>
+    <script src="Header.js"></script>
+</body>
+</html>
