@@ -45,6 +45,7 @@ button {
     --text: #20251f;
 }
 
+
 header.header {
     position: fixed !important;
     top: 0 !important;
@@ -1738,4 +1739,39 @@ footer#contact {
 }
 .tam-package {
     background: radial-gradient(circle at 50% 35%, #fff2be 0%, #d4af4a 68%, #7a5c18 100%);
+}
+@media (max-width: 992px) {
+    .menu {
+        display: none;
+    }
+
+        header.header .menu.is-open,
+        header.header .menu.active,
+        header.header .menu.show,
+        .menu.is-open,
+        .menu.active,
+        .menu.show {
+            display: flex !important;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 14px;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            width: 100%;
+            background: #285019;
+            padding: 18px min(5%, 32px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+            z-index: 99995;
+        }
+
+            .menu.is-open a,
+            .menu.active a,
+            .menu.show a {
+                display: block;
+                width: 100%;
+                padding: 4px 0;
+                font-size: 14px;
+            }
 }
