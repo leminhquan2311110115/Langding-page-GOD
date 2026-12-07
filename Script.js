@@ -237,25 +237,3 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 });
-document.addEventListener("DOMContentLoaded", () => {
-    const menuToggle = document.getElementById("menuToggle");
-    const menu = document.getElementById("menu");
-
-    if (!menuToggle || !menu) return;
-
-    menuToggle.addEventListener("click", (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        menu.classList.toggle("active");
-    });
-    menu.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", () => {
-            menu.classList.remove("active");
-        });
-    });
-    document.addEventListener("click", (e) => {
-        if (!menu.contains(e.target) && !menuToggle.contains(e.target)) {
-            menu.classList.remove("active");
-        }
-    });
-});
